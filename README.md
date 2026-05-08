@@ -118,16 +118,6 @@ pip install opencv-python mediapipe numpy pyautogui
 
 ---
 
-## 📸 Demo
-
-Add screenshots / GIF here:
-
-```md
-![Demo](assets/demo.gif)
-```
-
----
-
 ## 🔮 Future Improvements
 
 - Multi-hand support  
